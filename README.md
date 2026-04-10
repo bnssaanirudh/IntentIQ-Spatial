@@ -81,8 +81,3 @@ Our **Demand Score** is an institutional-grade composite index calculated as:
 
 ---
 
-## 🛡️ License
-Distributed under the MIT License. See `LICENSE` for more information.
-
----
-*Built for the Future of Geospatial Real Estate Analysis.*
